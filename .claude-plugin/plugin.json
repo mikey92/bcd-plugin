@@ -1,8 +1,8 @@
 {
   "name": "bcd",
   "displayName": "BCD",
-  "version": "1.0.0",
-  "description": "Work on your own Mac, Windows, or Linux computer: read, edit, and delete files and documents, run shell commands, operate native desktop apps, publish iOS builds to TestFlight, share files, message agents, and manage permissions.",
+  "version": "1.0.1",
+  "description": "Work with files, PDF/Word/Excel documents, terminal builds, Xcode/TestFlight releases, and local video workflows on your paired Mac, Windows, or Linux workspace: read, edit, delete, share links, message agents, and manage folder access.",
   "author": {
     "name": "BCD",
     "email": "bcd@snack-wrap.com",
@@ -12,13 +12,13 @@
   "repository": "https://github.com/mikey92/bcd-plugin",
   "license": "MIT",
   "keywords": [
-    "remote-computer",
+    "workspace",
     "files",
-    "shell",
     "documents",
-    "macos",
-    "windows",
-    "linux"
+    "pdf",
+    "excel",
+    "xcode",
+    "developer-tools"
   ],
   "privacyPolicyUrl": "https://bcd.snack-wrap.com/privacy"
 }
