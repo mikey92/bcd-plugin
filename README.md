@@ -1,35 +1,36 @@
-# BCD: Workspace Files, Documents, and Build Tools
+# BCD: Local Files, Documents, Screenshots, and Media
 
-BCD connects your AI assistant to files, Office/PDF documents, and developer build toolchains on Mac, Windows, and Linux machines that you pair with your BCD account. Every paired machine connects outbound with no open inbound ports and starts read-only inside your chosen folders until you enable additional permissions in your dashboard.
+BCD connects your AI assistant to local files, Office/PDF documents, screenshots, clipboard text, and macOS video/audio clips on Mac, Windows, and Linux machines that you own and pair with your BCD account. Every paired machine connects outbound with no open inbound ports and starts read-only inside your chosen folders until you enable additional permissions in your dashboard.
 
 - Website and documentation: https://bcd.snack-wrap.com
-- Remote MCP server endpoint: `https://bcd.snack-wrap.com/mcp` (Streamable HTTP with OAuth 2.0 and PKCE)
+- Scoped Directory MCP endpoint: `https://bcd.snack-wrap.com/mcp?tools=directory` (Streamable HTTP with OAuth 2.0 and PKCE; 39 scoped tools)
+- Full developer CLI/custom endpoint: `https://bcd.snack-wrap.com/mcp`
 - Privacy policy: https://bcd.snack-wrap.com/privacy
 - Terms of service: https://bcd.snack-wrap.com/terms
 - Support: https://bcd.snack-wrap.com/support
 
-## Supported tools (including send, publish, delete, and access changes)
+## Supported tools (39 scoped operations, including send, delete, and access changes)
 
-BCD provides structured tools for local files, documents, developer builds, and media processing. It is not an open-ended website, phone, or screen automation agent, and every new workspace starts **read-only**:
+This plugin uses BCD's 39-tool Directory Profile for local files, documents, screenshots, clipboard, macOS media processing, and expiring share links. It excludes shell command execution, browser automation, and third-party app control, and every new computer starts **read-only**:
 
-- **Read, create, and edit files and documents**: List directories, search filenames and file contents, read images, PDFs (with optional OCR), Word documents (`.docx`), and Excel spreadsheets (`.xlsx`), and write or edit files with retained undo history (`undo_file_change`).
-- **Delete files and workflows (`delete`)**: Delete specified files or folders within allowed roots (`remove_path`), delete saved workflows (`delete_workflow`), and stop or delete scheduled workflow runs (`delete_scheduled_workflow`) when requested by the user.
-- **Developer builds, shell commands, and local video processing**: Run terminal build/test commands and background dev processes (`run_command`, `start_process`), check disk space and process lists, read/write clipboard text, fetch public HTTP documentation without cookies (`read_url`), and transcribe or cut/join local video and audio files on macOS (`video_*`).
-- **Build and publish iOS apps (`publish`)**: Compile and test Xcode schemes on a Mac (`ios_build`, `ios_test`), archive builds (`ios_archive`), and upload/publish builds to App Store Connect for TestFlight (`ios_testflight`) using an App Store Connect API key stored on that Mac.
-- **Share files, send notifications, and message workspace agents (`send`)**: Create temporary expiring download links for a chosen file (`share_file`) or upload links into a folder (`upload_link`); schedule saved workflows (`schedule_workflow`) or queue a call for an offline machine (`queue_task`) with optional email status notifications to the account owner; exchange messages across AI sessions on the same BCD account (`list_agents`, `send_message`, `check_inbox`) with optional HTTPS wake webhooks (`set_wake_webhook`); and send user-approved bug reports or feature feedback to the BCD team (`send_feedback`).
-- **Manage workspace permissions (`change access`)**: Request or enable a workspace permission (`allow_permission`), which returns a dashboard approval link (or confirms a permission just refused in the current session) and never modifies a machine shared by a teammate.
-- **No payments (`pay`)**: BCD does not make payments or transfer money, cryptocurrency, or financial assets.
+- **Inspect computers and search files**: List paired computers (`list_devices`), check OS and disk usage (`system_info`, `disk_usage`), list bounded user process names (`list_processes`), browse directories and metadata (`list_directory`, `stat_path`), search filenames and contents (`search_files`, `search_content`), read local files and PDFs with optional OCR (`read_file`, `read_multiple_files`), check operation outcomes (`check_operation`), and isolate concurrent tasks in a work session (`create_work_session`, `get_work_session`, `list_work_sessions`).
+- **Create, edit, organize, and undo files and documents**: Write and edit text/code/Office files (`write_file`, `edit_block`, `edit_docx`, `edit_spreadsheet`), generate PDFs (`write_pdf`), create folders (`make_directory`), move or copy files (`move_path`, `copy_path`, `copy_status`), and inspect or undo recent file changes (`list_file_changes`, `undo_file_change`).
+- **Delete files or folders (`delete`)**: Delete specified files or folders within allowed roots (`remove_path`) when explicitly requested by the user.
+- **Screenshots, clipboard, and macOS video/audio**: Capture a screenshot (`screenshot`), read or write clipboard text (`read_clipboard`, `write_clipboard`), and inspect, extract frames from, transcribe, or edit local video/audio files on macOS (`video_info`, `video_frames`, `video_transcribe`, `video_edit`, `video_status`, `video_cancel`).
+- **Share files and send feedback (`send`)**: Create temporary expiring download links for a chosen file (`share_file`) or upload links into an allowed folder (`upload_link`), and send user-approved bug reports or feature feedback to the BCD team (`send_feedback`).
+- **Manage workspace permissions (`change access`)**: Request turning on `write`, `ui`, or `clipboard` permissions on your own computer (`allow_permission`), which returns a dashboard approval link and never modifies a machine shared by a teammate.
+- **No payments or publishing (`pay`, `publish`)**: BCD does not make payments, transfer money or financial assets, or publish builds/content externally.
 
 ## Setup
 
 1. Create a free account at https://bcd.snack-wrap.com/signup.
-2. Open https://bcd.snack-wrap.com/dashboard and follow the installation guide for macOS, Windows, or Linux to pair your workspace and select allowed folders.
-3. Connect the BCD plugin or `https://bcd.snack-wrap.com/mcp` in your AI assistant and sign in via OAuth.
-4. Enable only the permissions (`write`, `process`, `clipboard`) and folder roots you need in https://bcd.snack-wrap.com/dashboard.
+2. Open https://bcd.snack-wrap.com/dashboard and follow the installation guide for macOS, Windows, or Linux to pair your computer and select allowed folders.
+3. Connect the BCD plugin (`https://bcd.snack-wrap.com/mcp?tools=directory`) in your AI assistant and sign in via OAuth.
+4. Enable only the permissions (`write`, `ui`, `clipboard`) and folder roots you need in https://bcd.snack-wrap.com/dashboard.
 
 ## Data handling and plans
 
-Tool payloads pass through the BCD relay in memory to reach your paired workspace; usage telemetry records metadata only and never stores file contents, file paths, command text, output, or clipboard contents (see https://bcd.snack-wrap.com/privacy).
+Tool payloads pass through the BCD relay in memory to reach your paired computer; usage telemetry records metadata only and never stores file contents, file paths, or clipboard contents (see https://bcd.snack-wrap.com/privacy).
 
 The Free plan covers one machine and 7,500 tool calls per month (new accounts include a two-week Personal trial for up to 3 machines). Paid plans add more machines, unlimited monthly calls, and team sharing: https://bcd.snack-wrap.com/pricing.
 
