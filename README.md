@@ -23,9 +23,7 @@ Every newly paired computer starts **read-only** by default. Actions that modify
 ## Setup
 
 1. Create a free account at https://bcd.snack-wrap.com/signup.
-2. Install the BCD agent on your computer and approve it in your browser:
-   - macOS or Linux (Terminal): `curl -fsSL https://bcd.snack-wrap.com | bash`
-   - Windows (PowerShell): `irm https://bcd.snack-wrap.com/install.ps1 | iex`
+2. Open https://bcd.snack-wrap.com/dashboard and follow the installation instructions for macOS, Windows, or Linux to install the BCD agent and approve the computer in your browser.
 3. Connect the BCD plugin or `https://bcd.snack-wrap.com/mcp` in your AI assistant and sign in via OAuth.
 4. Enable only the device permissions (`write`, `process`, `ui`, `clipboard`, `screen`) and folder roots you want in https://bcd.snack-wrap.com/dashboard.
 
