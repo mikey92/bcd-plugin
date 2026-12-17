@@ -1,6 +1,6 @@
-# BCD: Local Files, Documents, Screenshots, and Media
+# BCD: Remote Computer & Local Files
 
-BCD connects your AI assistant to local files, Office/PDF documents, screenshots, clipboard text, and macOS video/audio clips on Mac, Windows, and Linux machines that you own and pair with your BCD account. Every paired machine connects outbound with no open inbound ports and starts read-only inside your chosen folders until you enable additional permissions in your dashboard.
+BCD connects your AI assistant to local files, Office/PDF documents, screenshots, clipboard text, and macOS video/audio clips on remote Mac, Windows, and Linux machines that you own and pair with your BCD account. Every paired machine connects outbound with no open inbound ports and starts read-only inside your chosen folders until you enable additional permissions in your dashboard.
 
 - Website and documentation: https://bcd.snack-wrap.com
 - Scoped Directory MCP endpoint: `https://bcd.snack-wrap.com/mcp?tools=directory` (Streamable HTTP with OAuth 2.0 and PKCE; 39 scoped tools)

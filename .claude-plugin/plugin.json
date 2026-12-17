@@ -1,8 +1,8 @@
 {
   "name": "bcd",
-  "displayName": "BCD",
-  "version": "1.0.5",
-  "description": "Work with local files, PDF (with OCR), Word, and Excel documents, screenshots, clipboard text, and macOS video/audio clips on your paired Mac, Windows, or Linux computer: read, edit, delete, share links, and manage folder access.",
+  "displayName": "BCD: Remote Computer & Local Files",
+  "version": "1.0.6",
+  "description": "Access local files, PDF (with OCR), Word (.docx), and Excel (.xlsx) documents, screenshots, clipboard text, and macOS video/audio clips on your remote Mac, Windows, or Linux computer: read, edit, delete, share links, and manage folder access.",
   "author": {
     "name": "BCD",
     "email": "bcd@snack-wrap.com",
@@ -12,9 +12,13 @@
   "repository": "https://github.com/mikey92/bcd-plugin",
   "license": "MIT",
   "keywords": [
+    "remote-computer",
+    "remote",
+    "local-files",
     "files",
     "documents",
     "pdf",
+    "ocr",
     "excel",
     "docx",
     "macos",
