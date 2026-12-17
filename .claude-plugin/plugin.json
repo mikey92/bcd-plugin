@@ -1,8 +1,8 @@
 {
   "name": "bcd",
-  "displayName": "BCD: Remote Computer & Local Files",
-  "version": "1.0.6",
-  "description": "Access local files, PDF (with OCR), Word (.docx), and Excel (.xlsx) documents, screenshots, clipboard text, and macOS video/audio clips on your remote Mac, Windows, or Linux computer: read, edit, delete, share links, and manage folder access.",
+  "displayName": "BCD",
+  "version": "1.0.7",
+  "description": "Remote computer and local files access for Mac, Windows, and Linux: read, edit, and delete files, PDF (with OCR), Word (.docx), and Excel (.xlsx) documents, screenshots, clipboard text, macOS video/audio clips, and share links.",
   "author": {
     "name": "BCD",
     "email": "bcd@snack-wrap.com",
