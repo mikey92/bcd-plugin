@@ -3,7 +3,7 @@
 BCD connects your AI assistant to local files, Office/PDF documents, screenshots, clipboard text, and macOS video/audio clips on Mac, Windows, and Linux machines that you own and pair with your BCD account. Every paired machine connects outbound with no open inbound ports and starts read-only inside your chosen folders until you enable additional permissions in your dashboard.
 
 - Website and documentation: https://bcd.snack-wrap.com
-- Scoped Directory MCP endpoint: `https://bcd.snack-wrap.com/mcp/directory` (Streamable HTTP with OAuth 2.0 and PKCE; 39 scoped tools)
+- Scoped Directory MCP endpoint: `https://bcd.snack-wrap.com/mcp?tools=directory` (Streamable HTTP with OAuth 2.0 and PKCE; 39 scoped tools)
 - Privacy policy: https://bcd.snack-wrap.com/privacy
 - Terms of service: https://bcd.snack-wrap.com/terms
 - Support: https://bcd.snack-wrap.com/support
@@ -24,7 +24,7 @@ This plugin uses BCD's 39-tool Directory Profile for local files, documents, scr
 
 1. Create a free account at https://bcd.snack-wrap.com/signup.
 2. Open https://bcd.snack-wrap.com/dashboard and follow the installation guide for macOS, Windows, or Linux to pair your computer and select allowed folders.
-3. Connect the BCD plugin (`https://bcd.snack-wrap.com/mcp/directory`) in your AI assistant and sign in via OAuth.
+3. Connect the BCD plugin (`https://bcd.snack-wrap.com/mcp?tools=directory`) in your AI assistant and sign in via OAuth.
 4. Enable only the permissions (`write`, `ui`, `clipboard`) and folder roots you need in https://bcd.snack-wrap.com/dashboard.
 
 ## Data handling and plans

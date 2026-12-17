@@ -1,7 +1,7 @@
 {
   "name": "bcd",
   "displayName": "BCD",
-  "version": "1.0.4",
+  "version": "1.0.5",
   "description": "Work with local files, PDF (with OCR), Word, and Excel documents, screenshots, clipboard text, and macOS video/audio clips on your paired Mac, Windows, or Linux computer: read, edit, delete, share links, and manage folder access.",
   "author": {
     "name": "BCD",
